@@ -1,0 +1,66 @@
+# === HỆ THỐNG CƠ BẢN & BOOT ===
+amd-ucode
+intel-ucode
+base
+linux
+linux-firmware
+mkinitcpio
+mkinitcpio-archiso
+grub
+efibootmgr
+syslinux
+bash
+
+# === CÔNG CỤ XÂY DỰNG LFS (LFS REQUIREMENTS) ===
+# (base-devel bao gồm: gcc, g++, binutils, make, m4, patch, pkgconf...)
+base-devel
+bison
+gawk
+texinfo
+python
+perl
+diffutils
+
+# === PHÂN VÙNG VÀ ĐỊNH DẠNG (EXT4) ===
+dosfstools
+e2fsprogs
+parted
+gptfdisk
+nvme-cli
+bcachefs-tools
+btrfs-progs
+exfatprogs
+f2fs-tools
+jfsutils
+ntfs-3g
+udftools
+xfsprogs
+nilfs-utils
+
+# === MẠNG VÀ SSH ===
+networkmanager
+modemmanager
+iwd
+iw
+broadcom-wl
+openssh
+systemd-resolvconf
+wget
+rsync
+
+# === TRÌNH BIÊN TẬP VÀ CÔNG CỤ HỖ TRỢ ===
+vim
+less
+sudo
+man-db
+man-pages
+terminus-font
+usbutils
+
+# === CÔNG CỤ CHỐNG ĐỨT KẾT NỐI KHI DÙNG SSH ===
+tmux
+
+# === DRIVER CHO MÁY ẢO (Giữ lại nếu bạn build LFS trên máy ảo) ===
+open-vm-tools
+qemu-guest-agent
+virtualbox-guest-utils-nox
